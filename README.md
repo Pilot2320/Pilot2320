@@ -2,12 +2,12 @@
 
 Специализируюсь на **Backend-разработке** и **DevOps-инжиниринге** — проектирую серверные архитектуры, настраиваю CI/CD, контейнеризацию и инфраструктуру.
 
-Сейчас работаю над мессенджером **AURA**.
-
 ---
 
 ### Избранные проекты
 
+- **[AURA](https://github.com/Pilot2320/AURA)** — кроссплатформенный игровой мессенджер (кланы, real-time чат, голосовые лобби и стримы через WebRTC/LiveKit, Desktop/Android-клиенты) на микросервисной событийной архитектуре.
+  `Elixir` · `Phoenix` · `React 19` · `TypeScript` · `NATS` · `PostgreSQL` · `LiveKit`
 - **[Teacher-DEVOPS](https://github.com/Pilot2320/Teacher-DEVOPS)** (`DevOps Lab`) — автономное Windows-приложение для изучения теории и практики DevOps/SRE (9 модулей, 36 уроков, 30 кейсов) на базе ядра Linux 6.8.12 x86 во встроенном эмуляторе WebAssembly (`v86`).
   `TypeScript` · `WebAssembly` · `Linux`
 - **[afina-business-bank](https://github.com/Pilot2320/afina-business-bank)** (`Афина Банк`) — полнофункциональный банковский веб-сервис с антифрод-моделью на ML.NET, локальным LLM (Ollama) для объяснения алертов и запуском через `docker compose`.
